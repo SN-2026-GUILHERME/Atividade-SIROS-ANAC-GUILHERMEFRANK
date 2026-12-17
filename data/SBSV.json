@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-16T19:23:29.249362+00:00",
+  "updated_at": "2026-12-17T01:44:30.910989+00:00",
   "data_referencia": "2026-12-16",
   "airport_icao": "SBSV",
   "airport_name": "Salvador",
   "airport_info": {
-    "sg_aerodromo_icao": "SBSV",
-    "sg_aerodromo_iata": "SSA",
-    "descricao": "DEPUTADO LUÍS EDUARDO MAGALHÃES - SALVADOR - BA - BRASIL"
+    "sg_aerodromo_icao": "SBEG",
+    "sg_aerodromo_iata": "MAO",
+    "descricao": "EDUARDO GOMES - MANAUS - AM - BRASIL"
   },
   "source": "SIROS/ANAC",
   "source_url": "https://sas.anac.gov.br/sas/siros_api/",
